@@ -1,1 +1,1 @@
-* [building](https://github.com/harold1970/stellerOS/wiki/building)
+* # [setup](https://github.com/harold1970/stellerOS/wiki/setup)
